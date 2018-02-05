@@ -22,12 +22,13 @@ This is a new project, at best it could currently be viewed as a proof of concep
 * single bit input and output are implemented with clockwork state changes being
 triggered when inputs change
 * the runtime supports execution of multiple clockwork tasks in (cooperative) parallel
-* analogue output has been added but not yet tested
+* analogue output has been added and seems to work (on a single pin) via the cw_ANALOGOUTPUT machine
+* machines now have a list of dependent machines and wake them up when necessary
 
 # Next
 
-* retain a list of dependent machines to wake tasks when status changes
-* generate wakeup events for dependent machines
+* add the code for dependent machines into the code generator
+* ...
 
 # Soon
 
